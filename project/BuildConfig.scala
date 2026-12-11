@@ -52,10 +52,10 @@ object BuildConfig extends Dependencies {
 trait Dependencies {
 
   private object versions {
-    val temporal   = "1.40.0"
+    val temporal   = "1.42.0"
     val zio        = "2.1.27"
     val zioJson    = "1.1.3"
-    val zioLogging = "2.5.3"
+    val zioLogging = "2.5.5"
     val zioPrelude = "1.0.0-RC48"
     val enumeratum = "1.9.0"
     val otel       = "1.67.0"
@@ -78,7 +78,7 @@ trait Dependencies {
     val testFrameworks = Seq(new TestFramework("zio.test.sbt.ZTestFramework"))
 
     // only for examples
-    val cli = "dev.zio" %% "zio-cli" % "0.8.2"
+    val cli = "dev.zio" %% "zio-cli" % "0.8.3"
   }
 
   object Scalapb {
@@ -94,7 +94,7 @@ trait Dependencies {
   object Logging {
     val zio      = "dev.zio"       %% "zio-logging"       % versions.zioLogging
     val zioSlf4j = "dev.zio"       %% "zio-logging-slf4j" % versions.zioLogging
-    val logback  = "ch.qos.logback" % "logback-classic"   % "1.6.6"
+    val logback  = "ch.qos.logback" % "logback-classic"   % "1.6.8"
   }
 
   object Testing {
@@ -111,6 +111,6 @@ trait Dependencies {
 
     val otel = Seq(otelApi, otelSdk, otelExporterOtlp, otelTracePropagators, otelOpentracingShim, otelSemvonc)
 
-    val micrometerOtlp = "io.micrometer" % "micrometer-registry-otlp" % "1.17.2"
+    val micrometerOtlp = "io.micrometer" % "micrometer-registry-otlp" % "1.17.3"
   }
 }
