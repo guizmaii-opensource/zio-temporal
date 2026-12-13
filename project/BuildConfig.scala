@@ -58,7 +58,7 @@ trait Dependencies {
     val zioLogging = "2.5.5"
     val zioPrelude = "1.0.0-RC49"
     val enumeratum = "1.9.0"
-    val otel       = "1.68.0"
+    val otel       = "1.69.0"
   }
 
   object Temporal {
