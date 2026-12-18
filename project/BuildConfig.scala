@@ -111,6 +111,6 @@ trait Dependencies {
 
     val otel = Seq(otelApi, otelSdk, otelExporterOtlp, otelTracePropagators, otelOpentracingShim, otelSemvonc)
 
-    val micrometerOtlp = "io.micrometer" % "micrometer-registry-otlp" % "1.18.0"
+    val micrometerOtlp = "io.micrometer" % "micrometer-registry-otlp" % "1.18.1"
   }
 }
