@@ -54,7 +54,7 @@ trait Dependencies {
   private object versions {
     val temporal   = "1.42.0"
     val zio        = "2.2.0"
-    val zioJson    = "1.1.3"
+    val zioJson    = "1.2.0"
     val zioLogging = "2.5.5"
     val zioPrelude = "1.0.0-RC49"
     val enumeratum = "1.9.0"
